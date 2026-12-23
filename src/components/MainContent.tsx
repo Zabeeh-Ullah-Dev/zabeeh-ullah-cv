@@ -12,6 +12,7 @@ import {
   EDUCATION_RECORDS,
   FEATURED_PROJECTS,
   PROFILE,
+  OPEN_SOURCE,
   SERVICES_OFFERED,
   TECHNICAL_SKILL_CATEGORIES,
 } from '../data/cvData';
@@ -60,7 +61,7 @@ export function MainContent({
       {/* Top Resume Action Bar (Hidden in Print) */}
       <div className="no-print flex flex-wrap items-center justify-between gap-3 border-b border-hairline pb-5">
         <div className="text-[0.875rem] text-muted-slate">
-          Print-ready &amp; ATS-optimized resume
+          Single-column, text-based ATS resume
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
@@ -70,7 +71,7 @@ export function MainContent({
             className="inline-flex items-center gap-2 whitespace-nowrap rounded border border-steel-blue bg-steel-blue px-4 py-2 text-[0.85rem] font-medium text-white transition-all duration-200 hover:-translate-y-px hover:border-steel-blue-dark hover:bg-steel-blue-dark hover:shadow-[0_2px_8px_rgba(74,111,165,0.25)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-steel-blue"
           >
             <Printer className="h-4 w-4 shrink-0" aria-hidden="true" />
-            Download as PDF
+            Print / Save as PDF
           </button>
 
           <a
@@ -123,6 +124,20 @@ export function MainContent({
             </div>
           ))}
         </div>
+      </FadeSection>
+
+      <FadeSection id="open-source">
+        <SectionHeading title="Open-Source Contributions" />
+        <p className="mb-4 text-base leading-relaxed text-muted-slate">{OPEN_SOURCE.summary}</p>
+        <ul className="space-y-3">
+          {OPEN_SOURCE.contributions.map((contribution) => (
+            <li key={contribution.project} className="rounded border border-hairline bg-white p-4">
+              <a href={contribution.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-steel-blue underline underline-offset-2">{contribution.project} — Merged pull request</a>
+              <p className="mt-1 text-sm text-muted-slate">{contribution.description}</p>
+            </li>
+          ))}
+        </ul>
+        <a href={OPEN_SOURCE.proofUrl} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block font-semibold text-steel-blue underline underline-offset-2">View all merged contributions on GitHub</a>
       </FadeSection>
 
       {/* Section 3: What I Offer */}

@@ -69,7 +69,7 @@ export interface NavSectionItem {
 
 export const PROFILE = {
   name: 'Zabeeh Ullah',
-  headline: 'BS Computer Science Student · Aspiring MERN / Full-Stack Developer',
+  headline: 'Software Engineer & Full-Stack Web Developer | BS Computer Science',
   location: 'Peshawar, KP, Pakistan',
   fullLocation: 'Peshawar, Khyber Pakhtunkhwa, Pakistan',
   phoneDisplay: '+92 307 050 9981',
@@ -83,7 +83,7 @@ export const PROFILE = {
   linkedinProfileUrl: 'https://www.linkedin.com/in/zabeeh-ullah-1b6094382/',
   portfolioUrl: 'https://zabeeh-ullah.netlify.app/',
   summary:
-    'BS Computer Science student (5th semester) at City University of Science and Information Technology (CUSIT), Peshawar, with a CGPA of 3.72 / 4.00 and a Diploma in Information Technology (753 / 1000). Aspiring MERN Stack and Full-Stack Developer with a foundation in HTML, CSS, JavaScript, PHP, MySQL, programming fundamentals, and object-oriented design. Building practical web development projects and developing skills in React.js, Node.js, Express.js, and MongoDB. Seeking a paid remote software development internship to contribute to real-world applications, strengthen engineering practices, and learn within a collaborative development team.',
+    'Computer Science undergraduate (CGPA 3.72/4.00) and full-stack web developer building React, Node.js, Express.js and database-backed applications. Open-source contributor with 51 merged pull requests across nine external repositories as of December 2026, including Base UI, Recharts and Flisk CLI. Experienced in debugging, regression testing, Git workflows and responsive interfaces. Seeking software engineering and full-stack development internships and junior roles.',
   interests:
     'Keen interest in exploring emerging technologies, solving algorithmic logic problems, playing sports (especially cricket) for teamwork and focus, and maintaining a personal commitment to continuous daily learning.',
 };
@@ -128,10 +128,11 @@ export const PROGRAMMING_STACK: StackTag[] = [
   { name: 'C++', level: 'Advanced' },
   { name: 'PHP', level: 'Advanced' },
   { name: 'MySQL', level: 'Advanced' },
-  { name: 'React.js', level: 'Developing' },
-  { name: 'Node.js', level: 'Developing' },
-  { name: 'Express.js', level: 'Developing' },
-  { name: 'MongoDB', level: 'Developing' },
+  { name: 'React.js' },
+  { name: 'Node.js' },
+  { name: 'Express.js' },
+  { name: 'MongoDB' },
+  { name: 'TypeScript' },
   { name: 'Python', level: 'Beginner' },
 ];
 
@@ -142,6 +143,10 @@ export const TOOLS_WORKFLOW: string[] = [
   'Tailwind CSS',
   'REST APIs',
   'Web Debugging',
+  'Vitest',
+  'Regression Testing',
+  'Code Review',
+  'Vite',
   'Responsive Design',
 ];
 
@@ -157,6 +162,7 @@ export const CORE_SKILLS: string[] = [
 export const NAV_SECTIONS: NavSectionItem[] = [
   { id: 'summary', label: 'Summary' },
   { id: 'skills', label: 'Technical Skills' },
+  { id: 'open-source', label: 'Open Source' },
   { id: 'services', label: 'Services Offered' },
   { id: 'projects', label: 'Featured Projects' },
   { id: 'education', label: 'Education & Record' },
@@ -166,35 +172,24 @@ export const NAV_SECTIONS: NavSectionItem[] = [
 ];
 
 export const TECHNICAL_SKILL_CATEGORIES: SkillCategory[] = [
-  {
-    title: 'Frontend',
-    description:
-      'HTML5, CSS3, JavaScript, Tailwind CSS, responsive web design, React.js (developing)',
-  },
-  {
-    title: 'MERN Stack',
-    description:
-      'MongoDB, Express.js, React.js, Node.js (currently developing practical skills)',
-  },
-  {
-    title: 'Backend & Databases',
-    description: 'PHP, MySQL, database fundamentals, REST API concepts',
-  },
-  {
-    title: 'Programming & CS Fundamentals',
-    description:
-      'C++, Python (beginner), object-oriented programming, data structures fundamentals, problem-solving',
-  },
-  {
-    title: 'Tools & Workflow',
-    description: 'Git, GitHub, Vite, VS Code, web application debugging',
-  },
-  {
-    title: 'Professional Skills',
-    description:
-      'Teamwork, communication, critical thinking, continuous learning',
-  },
+  { title: 'Languages', description: 'JavaScript, TypeScript, C++, PHP, SQL, HTML5, CSS3, Python (basic)' },
+  { title: 'Frontend', description: 'React.js, Tailwind CSS, Vite, responsive design, web accessibility' },
+  { title: 'Backend & Databases', description: 'Node.js, Express.js, REST APIs, MongoDB, Mongoose, MySQL' },
+  { title: 'Testing & Tools', description: 'Git, GitHub, Vitest, regression testing, debugging, code review, VS Code' },
+  { title: 'CS Fundamentals', description: 'Data structures and algorithms, object-oriented programming, problem-solving' },
 ];
+
+export const OPEN_SOURCE = {
+  role: 'Open-Source Contributor',
+  period: 'December 2026',
+  summary: '51 merged pull requests across nine external repositories (as of 23 December 2026). Contributions include bug fixes, regression tests, accessibility improvements and developer tooling.',
+  contributions: [
+    { project: 'Base UI', description: 'Fixed keyboard focus handling when a Select popup closes, improving navigation accessibility.', url: 'https://github.com/mui/base-ui/pull/6491' },
+    { project: 'Recharts', description: 'Refactored Brush panorama rendering to use React context instead of cloneElement.', url: 'https://github.com/recharts/recharts/pull/8563' },
+    { project: 'Flisk CLI', description: 'Resolved Git default-branch detection during upgrades and added regression tests covering main and master branches.', url: 'https://github.com/flisk-sh/flisk-cli/pull/1160' },
+  ],
+  proofUrl: 'https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AZabeeh-Ullah-Dev+-user%3AZabeeh-Ullah-Dev',
+};
 
 export const SERVICES_OFFERED: ServiceItem[] = [
   {
@@ -205,7 +200,7 @@ export const SERVICES_OFFERED: ServiceItem[] = [
   {
     title: 'Back-End Development',
     description:
-      'Building robust server-side processing using PHP, Node.js fundamentals, and structured relational MySQL databases.',
+      'Building robust server-side processing using PHP, Node.js, Express.js, MongoDB and relational MySQL databases.',
   },
   {
     title: 'Full-Stack Web Development',
@@ -221,6 +216,20 @@ export const SERVICES_OFFERED: ServiceItem[] = [
 
 export const FEATURED_PROJECTS: ProjectItem[] = [
   {
+    id: 'axiom-code',
+    title: 'Axiom Code — Coding & DSA Learning Platform',
+    category: 'react-node',
+    featured: true,
+    kicker: 'Full-Stack · React, Express & MongoDB',
+    description: 'Interactive C++ and JavaScript learning platform with a structured curriculum, 200 data structures and algorithms problems, and algorithm visualizations.',
+    highlights: [
+      'Built a React learning workspace with 200 DSA problems, JavaScript sandbox execution, simulated C++ and test-case verification.',
+      'Implemented Express REST APIs for account authentication and progress synchronization, backed by MongoDB or local JSON storage.',
+    ],
+    tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'JavaScript', 'REST APIs'],
+    githubUrl: 'https://github.com/Zabeeh-Ullah-Dev/learn-cpp-js-games',
+  },
+  {
     id: 'ctxscan',
     title: 'ctxscan — LLM Context Budget CLI',
     category: 'react-node',
@@ -229,7 +238,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     description:
       'A Node.js CLI and context-engineering utility that measures exact token counts across a repository, ranks source files by dependency importance, and packs a paste-ready LLM context bundle under a target token budget.',
     highlights: [
-      'Analyzes import dependency graphs to prioritize core modules over lockfiles and fixtures.',
+      'Implemented exact token counting and dependency-based file ranking to assemble repository context within an LLM token budget.',
       'Generates paste-ready context bundles with exact kept/dropped token reports and browser demo support.',
     ],
     tags: ['Node.js', 'JavaScript', 'CLI', 'LLM Tools'],
@@ -243,9 +252,9 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     featured: true,
     kicker: 'Flagship · React 19 Web Application',
     description:
-      'A responsive React 19 and Vite local services discovery application connecting households with electricians, plumbers, mechanics, and technicians through multi-criteria search and booking flows.',
+      'A responsive React and Vite prototype for discovering sample local service providers, filtering by trade and budget, and trying a booking flow. Requests are stored locally only.',
     highlights: [
-      'Engineered combined trade, neighborhood, and max-price filters with sorting by rating and visit price.',
+      'Built a local-services prototype featuring trade, location and price filters, rating/price sorting, and a local-only booking flow.',
       'Built an accessible booking request dialog with client-side validation and localStorage persistence.',
     ],
     tags: ['React 19', 'Vite', 'JavaScript', 'CSS3'],
@@ -374,9 +383,9 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
 export const EDUCATION_RECORDS: EducationItem[] = [
   {
     degree: 'Bachelor of Science in Computer Science (BS CS)',
-    institution: 'City University of Science & Technology (CUSIT), Peshawar',
+    institution: 'City University of Science and Information Technology (CUSIT), Peshawar',
     period: 'Sep 2024 – Present',
-    summary: 'Currently in 5th Semester · Cumulative CGPA: 3.72 / 4.00',
+    summary: 'Cumulative CGPA: 3.72 / 4.00',
     semesters: [
       { semester: '1st Sem', sgpa: '3.69', cgpa: '3.69' },
       { semester: '2nd Sem', sgpa: '3.92', cgpa: '3.83' },

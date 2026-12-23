@@ -32,7 +32,7 @@ export function AtsResumeModal({ open, onClose, onPrint }: AtsResumeModalProps) 
       aria-label="ATS-Friendly Resume Preview"
       className="no-print fixed inset-0 z-50 flex flex-col bg-deep-slate/70 backdrop-blur-[2px]"
     >
-      <div className="flex items-center justify-between gap-4 border-b border-sand-border bg-warm-white px-5 py-3.5 shadow-sm">
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-sand-border bg-warm-white px-5 py-3.5 shadow-sm">
         <div>
           <h2 className="font-heading text-lg font-bold text-deep-slate">
             ATS-Friendly Resume Preview
@@ -42,7 +42,7 @@ export function AtsResumeModal({ open, onClose, onPrint }: AtsResumeModalProps) 
           </p>
         </div>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2.5">
           <button
             type="button"
             onClick={onPrint}

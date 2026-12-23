@@ -13,6 +13,8 @@ import {
   CERTIFICATIONS,
   EDUCATION_RECORDS,
   FEATURED_PROJECTS,
+  OPEN_SOURCE,
+  PROFILE,
   TECHNICAL_SKILL_CATEGORIES,
 } from '../data/cvData';
 
@@ -29,22 +31,22 @@ test('getActiveSectionId identifies the active section at scroll positions', () 
   assert.equal(getActiveSectionId(0, []), '');
 });
 
-test('CV data includes all 4 flagship GitHub projects, 12 total projects, 5 certifications, and 6 skill categories', () => {
+test('CV data includes all 5 flagship GitHub projects, 13 total projects, 5 certifications, and 5 skill categories', () => {
   assert.deepEqual(
-    FEATURED_PROJECTS.slice(0, 4).map((p) => p.id),
-    ['ctxscan', 'fixnear', 'chrono-stopwatch', 'academic-portfolio'],
+    FEATURED_PROJECTS.slice(0, 5).map((p) => p.id),
+    ['axiom-code', 'ctxscan', 'fixnear', 'chrono-stopwatch', 'academic-portfolio'],
   );
-  assert.equal(FEATURED_PROJECTS.length, 12);
+  assert.equal(FEATURED_PROJECTS.length, 13);
   assert.equal(countLiveDemos(FEATURED_PROJECTS), 9);
   assert.equal(CERTIFICATIONS.length, 5);
-  assert.equal(TECHNICAL_SKILL_CATEGORIES.length, 6);
+  assert.equal(TECHNICAL_SKILL_CATEGORIES.length, 5);
 });
 
 test('filterProjectsByCategory filters React/Node and JavaScript/Web projects accurately', () => {
-  assert.equal(filterProjectsByCategory(FEATURED_PROJECTS, 'all').length, 12);
+  assert.equal(filterProjectsByCategory(FEATURED_PROJECTS, 'all').length, 13);
   assert.equal(
     filterProjectsByCategory(FEATURED_PROJECTS, 'react-node').length,
-    4,
+    5,
   );
   assert.equal(filterProjectsByCategory(FEATURED_PROJECTS, 'web').length, 8);
 });
@@ -74,4 +76,13 @@ test('resolveAssetUrl prefixes public assets cleanly for root, relative, and Git
     resolveAssetUrl('/assets/preview.png', '/zabeeh-ullah-cv'),
     '/zabeeh-ullah-cv/assets/preview.png',
   );
+});
+
+test('open-source experience has dated verified evidence and is navigable', () => {
+  assert.match(PROFILE.summary, /51 merged pull requests/);
+  assert.match(OPEN_SOURCE.summary, /23 December 2026/);
+  assert.equal(OPEN_SOURCE.contributions.length, 3);
+  for (const contribution of OPEN_SOURCE.contributions) {
+    assert.match(contribution.url, /^https:\/\/github\.com\/.+\/pull\/\d+$/);
+  }
 });

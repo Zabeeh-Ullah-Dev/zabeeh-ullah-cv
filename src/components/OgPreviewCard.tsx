@@ -39,7 +39,7 @@ export function OgPreviewCard() {
           <p className="text-[21px] font-medium leading-snug text-deep-slate">
             BS Computer Science Student
             <span className="block text-[19px] font-normal text-steel-blue">
-              Aspiring MERN &amp; Full-Stack Developer
+              Software Engineer &amp; Full-Stack Developer
             </span>
           </p>
 
@@ -54,16 +54,16 @@ export function OgPreviewCard() {
                 </span>
               </div>
               <div className="mt-2 whitespace-nowrap text-[12.5px] font-medium text-muted-slate">
-                CGPA &middot; CUSIT (5th Sem)
+                CGPA &middot; CUSIT
               </div>
             </div>
 
             <div className="border-l border-hairline pl-5">
               <div className="font-heading text-[30px] font-bold leading-none text-deep-slate">
-                10+
+                51
               </div>
               <div className="mt-2 whitespace-nowrap text-[12.5px] font-medium text-muted-slate">
-                Projects &middot; ctxscan, FixNear
+                Merged open-source PRs
               </div>
             </div>
 
