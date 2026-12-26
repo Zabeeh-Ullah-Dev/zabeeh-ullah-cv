@@ -60,7 +60,7 @@ export function OgPreviewCard() {
 
             <div className="border-l border-hairline pl-5">
               <div className="font-heading text-[30px] font-bold leading-none text-deep-slate">
-                51
+                76
               </div>
               <div className="mt-2 whitespace-nowrap text-[12.5px] font-medium text-muted-slate">
                 Merged open-source PRs
