@@ -83,7 +83,7 @@ export const PROFILE = {
   linkedinProfileUrl: 'https://www.linkedin.com/in/zabeeh-ullah-1b6094382/',
   portfolioUrl: 'https://zabeeh-ullah.netlify.app/',
   summary:
-    'Computer Science undergraduate (CGPA 3.72/4.00) and full-stack web developer building React, Node.js, Express.js and database-backed applications. Open-source contributor with 51 merged pull requests across nine external repositories as of December 2026, including Base UI, Recharts and Flisk CLI. Experienced in debugging, regression testing, Git workflows and responsive interfaces. Seeking software engineering and full-stack development internships and junior roles.',
+    'Computer Science undergraduate (CGPA 3.72/4.00) and full-stack web developer building React, Node.js, Express.js and database-backed applications. Open-source contributor with 76 merged pull requests in external repositories as of December 2026, including Base UI, Recharts and Flisk CLI. Experienced in debugging, regression testing, Git workflows and responsive interfaces. Seeking software engineering and full-stack development internships and junior roles.',
   interests:
     'Keen interest in exploring emerging technologies, solving algorithmic logic problems, playing sports (especially cricket) for teamwork and focus, and maintaining a personal commitment to continuous daily learning.',
 };
@@ -182,7 +182,7 @@ export const TECHNICAL_SKILL_CATEGORIES: SkillCategory[] = [
 export const OPEN_SOURCE = {
   role: 'Open-Source Contributor',
   period: 'December 2026',
-  summary: '51 merged pull requests across nine external repositories (as of 23 December 2026). Contributions include bug fixes, regression tests, accessibility improvements and developer tooling.',
+  summary: '76 merged pull requests in external repositories (as of 26 December 2026). Contributions include bug fixes, regression tests, accessibility improvements and developer tooling.',
   contributions: [
     { project: 'Base UI', description: 'Fixed keyboard focus handling when a Select popup closes, improving navigation accessibility.', url: 'https://github.com/mui/base-ui/pull/6491' },
     { project: 'Recharts', description: 'Refactored Brush panorama rendering to use React context instead of cloneElement.', url: 'https://github.com/recharts/recharts/pull/8563' },

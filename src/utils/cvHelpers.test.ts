@@ -79,8 +79,9 @@ test('resolveAssetUrl prefixes public assets cleanly for root, relative, and Git
 });
 
 test('open-source experience has dated verified evidence and is navigable', () => {
-  assert.match(PROFILE.summary, /51 merged pull requests/);
-  assert.match(OPEN_SOURCE.summary, /23 December 2026/);
+  assert.match(PROFILE.summary, /76 merged pull requests/);
+  assert.match(OPEN_SOURCE.summary, /76 merged pull requests/);
+  assert.match(OPEN_SOURCE.summary, /26 December 2026/);
   assert.equal(OPEN_SOURCE.contributions.length, 3);
   for (const contribution of OPEN_SOURCE.contributions) {
     assert.match(contribution.url, /^https:\/\/github\.com\/.+\/pull\/\d+$/);
